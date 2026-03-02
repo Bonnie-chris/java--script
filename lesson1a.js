@@ -1,0 +1,5 @@
+console.log ("Hello World")
+console.log ("Welcome to modcom")
+console.log("Thank you for your time")
+console.log("Happy to hear from you")
+console.log ("Give us  your feedback")
